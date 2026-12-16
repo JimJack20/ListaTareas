@@ -1,3 +1,5 @@
+// Mi primer proyecto utilizando Git y GitHub
+
 let precio = 250;
 let cantidad = 3;
 let saldo = 1000;
