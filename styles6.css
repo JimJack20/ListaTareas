@@ -1,0 +1,52 @@
+body {
+    font-family: Poppins;
+}
+input {
+    font-family: Poppins;
+}
+
+.primer {
+    font-family: Poppins;
+}
+
+#mensaje {
+    font-family: Poppins;
+}
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background-color: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+
+}
+
+.modal button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.modal button:hover {
+    background-color: #1d4ed8;
+}
+
+.modal-overlay.visible {
+    display: flex;
+}
