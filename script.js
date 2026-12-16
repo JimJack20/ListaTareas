@@ -1,4 +1,5 @@
 // Mi primer proyecto utilizando Git y GitHub
+// Nueva funcionalidad en desarrollo
 
 let precio = 250;
 let cantidad = 3;
